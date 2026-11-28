@@ -1,0 +1,15 @@
+# Java / Maven
+backend/target/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
